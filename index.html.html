@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>HERO Academy – MVP Demo Hub (Funders Version)</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style>
+body{
+  margin:0;
+  font-family:system-ui;
+  background:radial-gradient(circle at top left,#1b1f3b 0,#050818 40%,#02030a 100%);
+  color:#f5f7ff;
+  -webkit-font-smoothing:antialiased;
+}
+.page{max-width:1100px;margin:32px auto;padding:24px;}
+.shell{
+  background:radial-gradient(circle at top left,rgba(127,93,255,.25),rgba(5,8,24,.95));
+  border-radius:26px;
+  border:1px solid rgba(111,135,255,.25);
+  box-shadow:0 22px 60px rgba(0,0,0,.6);
+  padding:28px;
+}
+header h1{
+  font-size:28px;
+  margin:0 0 6px;
+  text-transform:uppercase;
+  letter-spacing:.08em;
+}
+header h1 span{
+  background:linear-gradient(120deg,#37d8ff,#7f5dff);
+  -webkit-background-clip:text;
+  color:transparent;
+}
+header h2{
+  margin:0 0 14px;
+  font-size:16px;
+  color:#b1b7d9;
+}
+.grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+  gap:20px;
+}
+.panel{
+  background:linear-gradient(150deg,rgba(12,18,46,.95),rgba(6,10,32,.95));
+  border-radius:22px;
+  border:1px solid rgba(103,126,255,.35);
+  padding:18px;
+  box-shadow:0 14px 32px rgba(0,0,0,.6);
+  position:relative;
+}
+.panel::before{
+  content:"";
+  position:absolute;inset:0;
+  background:radial-gradient(circle at top left,rgba(127,93,255,.14),transparent 60%);
+}
+.panel-inner{position:relative;z-index:2;}
+.badge{
+  display:inline-block;
+  padding:6px 12px;
+  border-radius:999px;
+  background:linear-gradient(135deg,rgba(127,93,255,.25),rgba(55,216,255,.25));
+  border:1px solid rgba(111,135,255,.45);
+  font-size:11px;
+  letter-spacing:.08em;
+  margin-bottom:6px;
+  text-transform:uppercase;
+}
+h3{
+  margin:0 0 6px;
+  font-size:15px;
+  letter-spacing:.1em;
+  text-transform:uppercase;
+}
+p{color:#b1b7d9;font-size:14px;line-height:1.45;margin:6px 0 10px;}
+ul{margin:10px 0 12px 18px;color:#b1b7d9;font-size:13px;}
+.btn{
+  display:inline-flex;
+  align-items:center;
+  gap:8px;
+  padding:8px 14px;
+  border-radius:999px;
+  text-decoration:none;
+  text-transform:uppercase;
+  font-size:12px;
+  background:linear-gradient(135deg,#7f5dff,#37d8ff);
+  color:#02030a;
+  font-weight:600;
+  box-shadow:0 14px 32px rgba(25,196,255,.45);
+  border:1px solid rgba(55,216,255,.6);
+}
+.btn:hover{filter:brightness(1.15);}
+footer{
+  margin-top:20px;
+  padding-top:12px;
+  border-top:1px solid rgba(90,110,180,.55);
+  font-size:12px;
+  color:#b1b7d9;
+}
+</style>
+</head>
+<body>
+<div class="page">
+<div class="shell">
+
+<header>
+  <h1><span>HERO Academy</span> – MVP Demonstration Hub</h1>
+  <h2>A unified innovation space showcasing the HERO Academy hybrid learning ecosystem.</h2>
+</header>
+
+<div class="grid">
+
+  <section class="panel">
+    <div class="panel-inner">
+      <div class="badge">MVP 01 · Learner View</div>
+      <h3>HEX Skills Hub</h3>
+      <p>
+        A protected learner environment featuring the HEX Skills Matrix™, AI mentors,
+        and mission-based progression. Demonstrates how young people build confidence,
+        wellbeing and employability through hybrid learning.
+      </p>
+      <ul>
+        <li>10-skill visual matrix with level progression.</li>
+        <li>AI mentors guiding reflection and motivation.</li>
+        <li>Real-real missions connected to education, sport and wellbeing.</li>
+      </ul>
+      <a class="btn" href="https://heroacademy.created.app" target="_blank">▶ Open Skills Hub MVP</a>
+    </div>
+  </section>
+
+  <section class="panel">
+    <div class="panel-inner">
+      <div class="badge">MVP 02 · System Console</div>
+      <h3>HERO System Engine</h3>
+      <p>
+        The backend architecture powering HERO Academy: configurable skills definitions,
+        AI mentor logic, mission templates and integration options for municipalities.
+      </p>
+      <ul>
+        <li>Editable skills & descriptors aligned to strategic priorities.</li>
+        <li>Configurable AI mentor profiles.</li>
+        <li>Scalable for education, youth and employment services.</li>
+      </ul>
+      <a class="btn" href="https://heroacademy.mgx.world" target="_blank">⚙ Open System Console MVP</a>
+    </div>
+  </section>
+
+  <section class="panel">
+    <div class="panel-inner">
+      <div class="badge">Media & Engagement</div>
+      <h3>HERO Academy Channel</h3>
+      <p>
+        A public-facing engagement layer showcasing storytelling, hybrid learning
+        concepts and animated HERO characters. Supports outreach, communication,
+        and youth-friendly impact dissemination.
+      </p>
+      <ul>
+        <li>Youth-friendly communication & outreach.</li>
+        <li>Story-driven content for NEET engagement.</li>
+        <li>Channel for impact stories and pilot updates.</li>
+      </ul>
+      <a class="btn" href="https://www.youtube.com/@HEROACADEMY-h9v" target="_blank">▣ Open Media Channel</a>
+    </div>
+  </section>
+
+</div>
+
+<footer>
+  © 2025 Ascendium Group – HERO Academy hybrid learning ecosystem.
+</footer>
+
+</div>
+</div>
+</body>
+</html>
